@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - [Your Name]</title>
+    <style>
+        /* --- CSS STYLES --- */
+        :root {
+            --primary-color: #2c3e50; /* Academic Dark Blue */
+            --accent-color: #3498db; /* Light Blue for links/highlights */
+            --bg-color: #f4f7f6;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: var(--card-bg);
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+
+        /* Header Section */
+        header {
+            display: flex;
+            align-items: center;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Makes it circular */
+            object-fit: cover;
+            margin-right: 30px;
+            border: 3px solid var(--bg-color);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            background-color: #ddd; /* Placeholder color */
+        }
+
+        .header-text h1 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 2.2rem;
+        }
+
+        .header-text p {
+            margin: 5px 0 0;
+            font-size: 1.1rem;
+            color: #666;
+        }
+
+        .contact-info {
+            margin-top: 10px;
+            font-size: 0.9rem;
+        }
+
+        /* Buttons */
+        .btn-download {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .btn-download:hover {
+            background-color: #1a252f;
+        }
+
+        /* Section Styling */
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            text-transform: uppercase;
+            font-size: 1.2rem;
+            letter-spacing: 1px;
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+
+        /* Timeline / Education Items */
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+        }
+
+        .date {
+            color: #666;
+            min-width: 120px;
+            text-align: right;
+        }
+
+        .subtitle {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 5px;
+        }
+
+        /* Skills Tags */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill-tag {
+            background: #eef2f5;
+            padding: 5px 12px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+            border: 1px solid #ddd;
+        }
+
+        /* Impressum (Legal) - Crucial for Germany */
+        footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            font-size: 0.8rem;
+            color: #888;
+            text-align: center;
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 600px) {
+            header { text-align: center; justify-content: center; }
+            .profile-img { margin-right: 0; margin-bottom: 20px; }
+            .item-header { flex-direction: column; }
+            .date { text-align: left; margin-bottom: 5px; }
+            .container { margin: 0; padding: 20px; border-radius: 0; }
+        }
+
+        /* Print Settings (For when professors print your site) */
+        @media print {
+            .btn-download { display: none; }
+            body { background: white; }
+            .container { box-shadow: none; margin: 0; width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <img src="your-photo.jpg" alt="Profile Photo" class="profile-img">
+            
+            <div class="header-text">
+                <h1>[Your Name]</h1>
+                <p>Aspiring Master's Student in [Your Subject]</p>
+                <div class="contact-info">
+                    📍 [City, Country] &nbsp;|&nbsp; ✉️ [your-email@example.com]
+                </div>
+                <a href="resume.pdf" class="btn-download" download>Download Full CV (PDF)</a>
+            </div>
+        </header>
+
+        <section>
+            <h2>About Me (Kurzprofil)</h2>
+            <p>
+                Motivated [Your Major] graduate with a strong foundation in [Key Skill 1] and [Key Skill 2]. 
+                I am eager to pursue a Master's degree in Germany to specialize in [Specialization] and contribute to research regarding [Topic].
+            </p>
+        </section>
+
+        <section>
+            <h2>Education (Ausbildung)</h2>
+            
+            <div class="item">
+                <div class="item-header">
+                    <span>Bachelor of Science in [Subject]</span>
+                    <span class="date">2020 – 2024</span>
+                </div>
+                <div class="subtitle">[University Name], [Country]</div>
+                <ul>
+                    <li><strong>GPA:</strong> [Your GPA] (German Equivalent: [Calculate it, e.g., 1.7])</li>
+                    <li><strong>Thesis:</strong> "[Title of your Thesis]"</li>
+                    <li><strong>Relevant Coursework:</strong> Data Structures, Algorithms, Linear Algebra.</li>
+                </ul>
+            </div>
+
+            </section>
+
+        <section>
+            <h2>Experience (Praktische Erfahrung)</h2>
+
+            <div class="item">
+                <div class="item-header">
+                    <span>Intern, [Department Name]</span>
+                    <span class="date">Jan 2023 – Jun 2023</span>
+                </div>
+                <div class="subtitle">[Company Name], [City]</div>
+                <ul>
+                    <li>Analyzed large datasets using Python to improve efficiency by 15%.</li>
+                    <li>Collaborated with a team of 4 to develop [Project Name].</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills (Kenntnisse)</h2>
+            <p><strong>Languages:</strong></p>
+            <div class="skills-container" style="margin-bottom: 15px;">
+                <span class="skill-tag">English (C1 - IELTS 7.5)</span>
+                <span class="skill-tag">German (A2 - Goethe)</span>
+                <span class="skill-tag">Hindi (Native)</span>
+            </div>
+
+            <p><strong>Technical Tools:</strong></p>
+            <div class="skills-container">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">MATLAB</span>
+                <span class="skill-tag">Microsoft Office</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Key Projects</h2>
+            <div class="item">
+                <div class="item-header">
+                    <span>Project Name</span>
+                    <span class="date"><a href="#" style="color:var(--accent-color)">View Code/Paper</a></span>
+                </div>
+                <p>A brief description of what you built or researched. Focus on the result.</p>
+            </div>
+        </section>
+
+        <footer>
+            <h3>Impressum (Legal Notice)</h3>
+            <p>
+                <strong>Angaben gemäß § 5 TMG:</strong><br>
+                [Your Name]<br>
+                [Your Street Address]<br>
+                [Your City, Zip Code, Country]<br><br>
+                <strong>Contact:</strong><br>
+                E-Mail: [your-email@example.com]<br>
+                Phone: [+91 000 000 000]
+            </p>
+            <p style="margin-top: 10px; font-size: 0.7rem;">
+                Note: This website does not use cookies or tracking tools.
+            </p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
